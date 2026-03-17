@@ -62,8 +62,9 @@ aside {
     padding: var(--pad-6);
     width: 70%;
     height: 100%;
-    top: calc(var(--pad-2) * 2 + var(--fs-600));
+    top: 0;
     right:0;
+    padding-top: 5rem;
     display: flex;
     flex-direction: column;
     gap: var(--gap-3);
@@ -227,6 +228,7 @@ nav {
     width: 100%;
     padding: var(--pad-2);
     box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3);
+    z-index: 1;
 }
 section {
     width: 100%;
